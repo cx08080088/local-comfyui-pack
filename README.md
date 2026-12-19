@@ -96,8 +96,9 @@ patches/              自动纠偏补丁说明（选错也能跑通）
 |---|---|---|
 | EP1 | 老显卡给大模型当前台（分流提速 3.6×） | [local-ai-smart-router](https://github.com/cx08080088/local-ai-smart-router) |
 | EP2 | 主力机调优实录（35→71 tok/s） | [local-llm-tuning](https://github.com/cx08080088/local-llm-tuning) |
-| **EP3** | **ComfyUI 出图不炸显存（本仓库）** | 本仓库 |
-| 下一集 | 自建文件盘，告别网盘 | 敬请关注 |
+| EP3 | ComfyUI 出图不炸显存（本仓库） | 本仓库 |
+| EP4 | 自建聊天 APP：你的聊天记录只属于你（Node + Socket.IO 实时 IM） | [freechat-selfhosted](https://github.com/cx08080088/freechat-selfhosted) |
+| 下一集 | 给老婆做的减脂 APP · 一套代码跑 5 端 | 敬请关注 |
 
 ## License
 
