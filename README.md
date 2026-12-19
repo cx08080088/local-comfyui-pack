@@ -97,7 +97,7 @@ patches/              自动纠偏补丁说明（选错也能跑通）
 | EP1 | 老显卡给大模型当前台（分流提速 3.6×） | [local-ai-smart-router](https://github.com/cx08080088/local-ai-smart-router) |
 | EP2 | 主力机调优实录（35→71 tok/s） | [local-llm-tuning](https://github.com/cx08080088/local-llm-tuning) |
 | **EP3** | **ComfyUI 出图不炸显存（本仓库）** | 本仓库 |
-| EP4 | 下一集：自建文件盘，告别网盘 | 待发布 |
+| 下一集 | 自建文件盘，告别网盘 | 敬请关注 |
 
 ## License
 
