@@ -96,9 +96,14 @@ patches/              自动纠偏补丁说明（选错也能跑通）
 |---|---|---|
 | EP1 | 老显卡给大模型当前台（分流提速 3.6×） | [local-ai-smart-router](https://github.com/cx08080088/local-ai-smart-router) |
 | EP2 | 主力机调优实录（35→71 tok/s） | [local-llm-tuning](https://github.com/cx08080088/local-llm-tuning) |
-| EP3 | ComfyUI 出图不炸显存（本仓库） | 本仓库 |
-| EP4 | 自建聊天 APP：你的聊天记录只属于你（Node + Socket.IO 实时 IM） | [freechat-selfhosted](https://github.com/cx08080088/freechat-selfhosted) |
-| 下一集 | 给老婆做的减脂 APP · 一套代码跑 5 端 | 敬请关注 |
+| **EP3** | **ComfyUI 出图不炸显存（8G 卡）（本仓库）** | 本仓库 |
+| EP4 | 自建聊天 APP | [freechat-selfhosted](https://github.com/cx08080088/freechat-selfhosted) |
+| EP5 | 给老婆做的减脂 APP · 一套代码跑 5 端 | [chili-fatloss-app](https://github.com/cx08080088/chili-fatloss-app) |
+| EP6 | 自托管文件盘，替代网盘 | [self-hosted-file-manager](https://github.com/cx08080088/self-hosted-file-manager) |
+| EP7 | 律所数字化 · 线索到立案全流程 | [legal-assistant-stack](https://github.com/cx08080088/legal-assistant-stack) |
+| EP8 | 闲鱼运营 · 自己当老板 | [xianyu-ops-lab](https://github.com/cx08080088/xianyu-ops-lab) |
+| EP9 | 自己搭建私域直播平台 | [private-live-stack](https://github.com/cx08080088/private-live-stack) |
+| EP10 | 灵貂网络 · 赋能企业 | [lynferret-enterprise](https://github.com/cx08080088/lynferret-enterprise) |
 
 ## License
 
